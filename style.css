@@ -1,0 +1,221 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+body {
+    background-color: #ffffff;
+    color: #9194a1;
+}
+.navigacia {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 30px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.logotipi {
+    color: #242a45;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+.meniulinkebi {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+.meniulinkebi span {
+    font-size: 13px;
+    color: #242a45;
+    cursor: pointer;
+    letter-spacing: 1px;
+}
+.meniulinkebi span:hover {
+    color: #fa5757;
+}
+.loginiknopka {
+    background-color: #fa5757;
+    color: #ffffff;
+    border: none;
+    padding: 10px 30px;
+    border-radius: 5px;
+    font-weight: bold;
+    cursor: pointer;
+    box-shadow: 0 4px 6px rgba(250,87,87,0.2);
+}
+.mtavarikonteineri {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+.herozona {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 50px;
+    padding: 60px 0;
+}
+.herotegsti {
+    flex: 1;
+}
+.herotegsti h1 {
+    font-size: 44px;
+    color: #242a45;
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+.herotegsti p {
+    font-size: 16px;
+    line-height: 1.6;
+    margin-bottom: 30px;
+}
+.knopkebisrow {
+    display: flex;
+    gap: 15px;
+}
+.lurjiknopka {
+    background-color: #5368df;
+    color: #ffffff;
+    border: none;
+    padding: 14px 24px;
+    border-radius: 5px;
+    font-weight: bold;
+    font-size: 14px;
+    cursor: pointer;
+    box-shadow: 0 5px 10px rgba(83,104,223,0.2);
+}
+.lurjiknopka:hover {
+    background-color: #4354b9;
+}
+.tetriknopka {
+    background-color: #f7f7f7;
+    color: #5368df;
+    border: none;
+    padding: 14px 24px;
+    border-radius: 5px;
+    font-weight: bold;
+    font-size: 14px;
+    cursor: pointer;
+    box-shadow: 0 5px 10px rgba(0,0,0,0.05);
+}
+.tetriknopka:hover {
+    background-color: #e5e5e5;
+}
+.herofoto {
+    flex: 1;
+}
+.herofoto img {
+    width: 100%;
+    display: block;
+}
+.ficiurebiszona {
+    padding: 60px 0;
+    text-align: center;
+}
+.ficiurebiszona h2 {
+    font-size: 30px;
+    color: #242a45;
+    margin-bottom: 20px;
+}
+.gancvxorci {
+    max-width: 500px;
+    margin: 0 auto 40px auto;
+    font-size: 16px;
+    line-height: 1.6;
+}
+.tabebisnav {
+    display: flex;
+    justify-content: center;
+    border-bottom: 1px solid #e5e5e5;
+    max-width: 700px;
+    margin: 0 auto 60px auto;
+}
+.tabebisnav span {
+    padding: 20px 30px;
+    font-size: 15px;
+    cursor: pointer;
+    color: #5a6072;
+}
+.tabebisnav span:hover {
+    color: #fa5757;
+}
+.tabebisnav span.aqtiuritabi {
+    color: #242a45;
+    border-bottom: 4px solid #fa5757;
+}
+.tabiskontenti {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 80px;
+    text-align: left;
+}
+.tabifoto {
+    flex: 1;
+}
+.tabifoto img {
+    width: 100%;
+    display: block;
+}
+.tabiteqsti {
+    flex: 1;
+}
+.tabiteqsti h2 {
+    font-size: 32px;
+    color: #242a45;
+    margin-bottom: 20px;
+}
+.tabiteqsti p {
+    font-size: 16px;
+    line-height: 1.6;
+    margin-bottom: 30px;
+}
+.daunloadzona {
+    padding: 60px 0 100px 0;
+    text-align: center;
+}
+.daunloadzona h2 {
+    font-size: 30px;
+    color: #242a45;
+    margin-bottom: 20px;
+}
+.kartochkebisrow {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 40px;
+}
+.brauzerkartochka {
+    background-color: #ffffff;
+    padding: 40px 20px 25px 20px;
+    border-radius: 10px;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.05);
+    width: 280px;
+    text-align: center;
+}
+.brauzerkartochka img {
+    width: 80px;
+    margin-bottom: 30px;
+}
+.brauzerkartochka h3 {
+    color: #242a45;
+    font-size: 18px;
+    margin-bottom: 8px;
+}
+.brauzerkartochka p {
+    font-size: 14px;
+    margin-bottom: 35px;
+    border-bottom: 4px dotted #f0f0f0;
+    padding-bottom: 25px;
+}
+.brauzerkartochka .lurjiknopka {
+    width: 100%;
+}
+.firefoxkart {
+    margin-top: 20px;
+}
+.operakart {
+    margin-top: 40px;
+}
